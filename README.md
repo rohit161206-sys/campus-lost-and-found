@@ -1,8 +1,12 @@
 # Campus Lost and Found Management System
 
 **Python Mini Project**  
-**Prepared by:** Rupesh Prajapati  
-**Enrollment/Roll No.:** S26CSEU1707
+| Name | Roll Number | Role |
+|---|---|---|
+| Rupesh Prajapati | S26CSEU1707 | Team Leader; coordination, integration and overall workflow |
+| Gaurish Vij | S26CSEU1638 | Python implementation, menu functions and CSV storage |
+| Yati Chauhan | S26CSEU1831 | Problem research, requirements, workflow and test planning |
+| Abhinav Kuma | S26CSEU1941 | Documentation, presentation and repository materials |
 
 ## Overview
 A menu-driven Python console application for recording and searching lost and found belongings within a college campus. Reports are saved locally in a CSV file so they remain available after the program is restarted.
